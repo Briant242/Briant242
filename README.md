@@ -1,30 +1,28 @@
-<div align="center">
-  <img src="https://img.sanishtech.com/u/117f8f756efd047a7f46fa316eefdc68.png" width="100%" alt="Jeryco Fabriant Banner">
-</div>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=briant242"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=briant242&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81667528%3Fu%3Dfd9918b3b7e8ffecf2daff093bf9f36245e8b680%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=briant242&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81667528%3Fu%3Dfd9918b3b7e8ffecf2daff093bf9f36245e8b680%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Jeryco's projects" />
+</picture></a>
 
-### About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=briant242&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=briant242&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-* Exploring Embedded Systems, IoT, and Computer Vision.
-* Building **MOT PLAY** — an interactive ESP32 desktop companion and audio player.
-* Focused on bridging hardware electronics with clean software logic.
+<a href="https://github.com/briant242">GitHub</a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=briant242&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=briant242&mode=dark&v=2026-11-11" width="100%" alt="About Jeryco: Hi there!! · I'm Jeryco Fabriant, from Indonesia! · Love to learn anything from anywhere! · Spread kindness!" />
+</picture>
 
-### Tech Stack & Tools
+### Up close
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2++&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS2">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Linux%20Lubuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Lubuntu">
-</div>
+<a href="https://github.com/Briant242/mot-play"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=briant242&i=0&r=mot-play&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=briant242&i=0&r=mot-play&mode=dark&v=2026-11-11" width="49%" alt="mot-play: Interactive ESP32 desktop pet featuring Pomodoro timer, ambient sounds, and touch controls." /></picture></a> <a href="https://github.com/Briant242/lastbite-sdg12"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=briant242&i=1&r=lastbite-sdg12&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=briant242&i=1&r=lastbite-sdg12&mode=dark&v=2026-11-11" width="49%" alt="lastbite-sdg12: " /></picture></a>
+<a href="https://github.com/Briant242/study-assistant"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=briant242&i=2&r=study-assistant&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=briant242&i=2&r=study-assistant&mode=dark&v=2026-11-11" width="49%" alt="study-assistant: " /></picture></a> <a href="https://github.com/Briant242/PythonLabs"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=briant242&i=3&r=PythonLabs&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=briant242&i=3&r=PythonLabs&mode=dark&v=2026-11-11" width="49%" alt="PythonLabs: I'll upload anything i makes on Python" /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=briant242&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=briant242&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Briant242&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats">
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=briant242">GitSkins</a></sub>
